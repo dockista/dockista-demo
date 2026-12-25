@@ -1,0 +1,54 @@
+/* Spot: true black, hairlines instead of shades, and one acid lime for what is selected.
+   The names are the same in the themes of all dockista demos. */
+:root[data-theme='dark'] {
+  --scheme: dark;
+  --bg: #000000;
+  --card: #0a0a0a;
+  --well: #161616;
+  --thumb: #2e2e2e;
+  --hover: #1a1a1a;
+  --line: #242424;
+  --line-soft: #181818;
+  --line-strong: #383838;
+  --text: #f4f4f2;
+  --text-2: #a0a09c;
+  --text-3: #82827e;
+  --accent: #c8f031;
+  --accent-text: #c8f031;
+  --on-accent: #0c1000;
+  --up: #1fcf9a;
+  --down: #ff5f62;
+  --warn: #f0b440;
+  --glass: rgb(20 20 20 / 0.86);
+  --shadow: 0 16px 44px rgb(0 0 0 / 0.7), 0 2px 8px rgb(0 0 0 / 0.5);
+  --shadow-card: inset 0 0 0 1px #1e1e1e;
+  --shadow-thumb: none;
+}
+:root[data-theme='light'] {
+  --scheme: light;
+  --bg: #ecece8;
+  --card: #ffffff;
+  --well: #f1f1ed;
+  --thumb: #ffffff;
+  --hover: #f1f1ed;
+  --line: #deded8;
+  --line-soft: #ecece7;
+  --line-strong: #c6c6be;
+  --text: #11120f;
+  --text-2: #575853;
+  --text-3: #6b6c66;
+  --accent: #526c00;
+  --accent-text: #4c6400;
+  --on-accent: #ffffff;
+  --up: #00754f;
+  --down: #c8283a;
+  --warn: #8a5800;
+  --glass: rgb(255 255 255 / 0.88);
+  --shadow: 0 16px 44px rgb(20 20 10 / 0.18), 0 2px 8px rgb(20 20 10 / 0.1);
+  --shadow-card: inset 0 0 0 1px #dcdcd5;
+  --shadow-thumb: 0 1px 2px rgb(20 20 10 / 0.18);
+}
+:root {
+  --radius: 6px;
+  --mono: ui-monospace, 'SF Mono', 'Cascadia Mono', 'Segoe UI Mono', 'Roboto Mono', Menlo, Consolas, monospace;
+}

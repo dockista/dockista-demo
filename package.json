@@ -1,0 +1,24 @@
+{
+  "name": "dockista-demo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A crypto spot terminal, built with dockista and plain JavaScript. No build step, no dependencies.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "test": "node --test tests/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dockista/dockista-demo.git"
+  },
+  "dependencies": {
+    "@dockista/core": "^0.1.0",
+    "@dockista/dom": "^0.1.0",
+    "@dockista/popout": "^0.1.0"
+  }
+}

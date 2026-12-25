@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-2e5MCQBA7s7e39eg1UhYamaO3czbUDl+mEg+6CK0gzs='; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A crypto spot terminal with dockable panels, built with dockista and plain JavaScript." />
+    <link rel="icon" href="./public/icon.svg" />
+    <link rel="stylesheet" href="./node_modules/@dockista/dom/dist/base.css" />
+    <link rel="stylesheet" href="./src/shell/shell.css" />
+    <link rel="stylesheet" href="./src/spot/theme.css" />
+    <link rel="stylesheet" href="./src/spot/spot.css" />
+    <title>Crypto – dockista</title>
+    <script type="importmap">
+      {
+        "imports": {
+          "@dockista/core": "./node_modules/@dockista/core/dist/index.js",
+          "@dockista/core/internal": "./node_modules/@dockista/core/dist/internal.js",
+          "@dockista/dom": "./node_modules/@dockista/dom/dist/index.js",
+          "@dockista/popout": "./node_modules/@dockista/popout/dist/index.js"
+        }
+      }
+    </script>
+    <script type="module" src="./src/spot/main.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
